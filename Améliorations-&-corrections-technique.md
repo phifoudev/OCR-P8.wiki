@@ -1,5 +1,3 @@
-# Améliorations & corrections technique
-
 ## Global
 
 Passage du code en ES6:
