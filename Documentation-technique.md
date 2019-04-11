@@ -7,7 +7,7 @@ L'application est basée sur le modèle Model View Controller.
 # Javascript
 ## app.js
 
-Permet la création d'une nouvelle tâche avec la classe `Todo`.
+Permet d'instancier l'application avec la classe `Todo`.
 
 ## controller.js
 
