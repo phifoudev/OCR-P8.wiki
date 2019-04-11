@@ -1,0 +1,26 @@
+# Améliorations & corrections technique
+
+## Global
+
+Passage du code en ES6:
+* Création de classes avec constructeur au lieu de fonctions et prototypes.
+* Ajout de fonctions fléchées.
+* Modification des chaînes de caractères multi-lignes.
+* Amélioration des modèles de libellés.
+
+## Javascript
+
+### controller.js
+[#93](https://github.com/phifoudev/OCR-P8/blob/72dc0272aa5f5d6f4abfc1734acd40937d5c4ead/js/controller.js#L93): Faute de frappe avec 3 d au lieu de 2 d à la méthode addItem() qui empêchait l'ajout d'un item.
+
+### store.js
+
+[#84](https://github.com/phifoudev/OCR-P8/blob/72dc0272aa5f5d6f4abfc1734acd40937d5c4ead/js/store.js#L84): Changement de la génération d'un ID unique avec la méthode Date.now().
+
+[#117](https://github.com/phifoudev/OCR-P8/blob/72dc0272aa5f5d6f4abfc1734acd40937d5c4ead/js/store.js#L117): Suppression d'une boucle inutile dans la méthode remove().
+
+## CSS
+
+### index.css
+[#189-195](https://github.com/phifoudev/OCR-P8/blob/72dc0272aa5f5d6f4abfc1734acd40937d5c4ead/node_modules/todomvc-app-css/index.css#L189): changement pour permettre l'affichage des checkbox. Utilisation de la pseudo-classe :checkbox et changement de content: par background-image:.
+
