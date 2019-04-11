@@ -1,5 +1,3 @@
-# Sommaire
-
 ### [Utilisation](https://github.com/phifoudev/OCR-P8/wiki/Utilisation)
 
 * Ajout de tâches
