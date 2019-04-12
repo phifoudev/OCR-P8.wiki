@@ -9,13 +9,13 @@ Passage du code en ES6:
 ## Javascript
 
 ### controller.js
-[#93](https://github.com/phifoudev/OCR-P8/blob/72dc0272aa5f5d6f4abfc1734acd40937d5c4ead/js/controller.js#L93): Faute de frappe avec 3 d au lieu de 2 d à la méthode addItem() qui empêchait l'ajout d'un item.
+[#93](https://github.com/phifoudev/OCR-P8/blob/72dc0272aa5f5d6f4abfc1734acd40937d5c4ead/js/controller.js#L93): Faute de frappe avec 3 d au lieu de 2 d à la méthode `addItem()` qui empêchait l'ajout d'un item.
 
 ### store.js
 
-[#84](https://github.com/phifoudev/OCR-P8/blob/72dc0272aa5f5d6f4abfc1734acd40937d5c4ead/js/store.js#L84): Changement de la génération d'un ID unique avec la méthode Date.now().
+[#84](https://github.com/phifoudev/OCR-P8/blob/72dc0272aa5f5d6f4abfc1734acd40937d5c4ead/js/store.js#L84): Changement de la génération d'un ID unique avec la méthode `Date.now()`.
 
-[#117](https://github.com/phifoudev/OCR-P8/blob/72dc0272aa5f5d6f4abfc1734acd40937d5c4ead/js/store.js#L117): Suppression d'une boucle inutile dans la méthode remove().
+[#117](https://github.com/phifoudev/OCR-P8/blob/72dc0272aa5f5d6f4abfc1734acd40937d5c4ead/js/store.js#L117): Suppression d'une boucle inutile dans la méthode `remove()`.
 
 ### template.js
 [#61](https://github.com/phifoudev/OCR-P8/blob/24b256d7c405a608f580f000aeaf183eae9017da/js/template.js#L61): Méthode show(). Suppression des variables i et l et ajout de let dans la boucle. Remplacement de `view = view + template` par `view += template`.
