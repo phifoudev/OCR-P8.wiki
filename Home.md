@@ -1,6 +1,6 @@
 ### [Utilisation](https://github.com/phifoudev/OCR-P8/wiki/Utilisation)
 
-* Ajout de tâches
+* [Ajout d'une tâche](https://github.com/phifoudev/OCR-P8/wiki/Utilisation#ajout-dune-t%C3%A2che)
 * Marquer une tâche
 * Suppression de tâches
 
