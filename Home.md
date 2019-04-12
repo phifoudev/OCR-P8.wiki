@@ -7,6 +7,10 @@
 
 ### [Documentation technique](https://github.com/phifoudev/OCR-P8/wiki/Documentation-technique)
 
+* [Global](https://github.com/phifoudev/OCR-P8/wiki/Am%C3%A9liorations-&-corrections-technique#global)
+* [Javascript](https://github.com/phifoudev/OCR-P8/wiki/Am%C3%A9liorations-&-corrections-technique#javascript)
+* [CSS](https://github.com/phifoudev/OCR-P8/wiki/Am%C3%A9liorations-&-corrections-technique#css)
+
 ### [Améliorations & corrections technique](https://github.com/phifoudev/OCR-P8/wiki/Am%C3%A9liorations-&-corrections-technique)
 
 ### [Audit de performance](https://github.com/phifoudev/OCR-P8/wiki/Audit-de-performance)
