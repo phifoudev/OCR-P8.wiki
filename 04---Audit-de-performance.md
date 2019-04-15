@@ -1,1 +1,45 @@
-Audit de performance
+# Outils de mesure
+
+L’audit a été réaliser avec les outils suivants :
+
+DevTools intégré à Google Chrome v73.0.3683.86
+
+# Performances
+
+## todoListMe
+![Site1 - Copie](https://user-images.githubusercontent.com/43842243/56116804-057f2680-5f67-11e9-8e8d-f4d74a82016d.JPG)
+
+## Todos
+![todos1 - Copie](https://user-images.githubusercontent.com/43842243/56116805-057f2680-5f67-11e9-88ad-dd79536e793a.JPG)
+
+### Légende
+
+`First Contentful Paint` marque le temps à partir de quand le premier texte ou image est dessiné à l’écran.
+
+`First Meaningful Paint` nous permet de savoir quand le premier contenu d’une page est visible.
+
+`Speed Index` correspond au délai moyen nécessaire à l'affichage des pixels au-dessus de la ligne de flottaison, soit la progression de l’affichage de la page.
+
+`First CPU Idle` indique le délai à partir duquel la thread (fil d’exécution) principale est suffisamment disponible pour gérer les entrées.
+
+`Time to interactive` indique le délai à partir duquel la page sera pleinement interactive.
+
+`Estimate Input Latency` correspond au temps de latence lors d’une entrée de l’utilisateur. 
+
+# Progression Visuelle
+
+![progressionVisuelle](https://user-images.githubusercontent.com/43842243/56115844-aae4cb00-5f64-11e9-9168-3bd5a26b25a7.JPG)
+
+# Poids par type de ressource
+
+![poidpartypederessource](https://user-images.githubusercontent.com/43842243/56115858-b0421580-5f64-11e9-90c5-1d7cb301a472.JPG)
+
+# Nombre de requêtes par type de ressource
+
+![requetes](https://user-images.githubusercontent.com/43842243/56115859-b0421580-5f64-11e9-87d9-08d429e72041.JPG)
+
+# Conclusion
+
+
+
+Pour les axes d'amélioration, todos: réduire le javascript et le CSS pour gagner des octets, essayer de réduire l'utilisation de script.
