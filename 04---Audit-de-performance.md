@@ -1,8 +1,10 @@
-# Outils de mesure
+# Conditions de mesure
 
-L’audit a été réaliser avec les outils suivants :
+L’audit a été réaliser dans les conditions suivantes :
 
-DevTools intégré à Google Chrome v73.0.3683.86
+* DevTools intégré à Google Chrome v73.0.3683.86
+* Ecran 1920*1080
+* connexion ADSL2
 
 # Performances
 
@@ -40,6 +42,7 @@ DevTools intégré à Google Chrome v73.0.3683.86
 
 # Conclusion
 
-
+A la vue des résultats, il apparait que todoListMe obtient des performances moyennes par rapport à todos. 
+En effet, si les premiers affichages de contenus sont très bons, la rapidité de l'affichage pour l'utilisateur (Speed Index) est de 3.9s; un temps assez long qui peut être augmenté dans une situation dégradée. Cela influe par conséquent sur l'interactivité de la page avec un TTI de 6,2s.
 
 Pour les axes d'amélioration, todos: réduire le javascript et le CSS pour gagner des octets, essayer de réduire l'utilisation de script.
