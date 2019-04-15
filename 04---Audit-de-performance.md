@@ -52,10 +52,10 @@ La différence de performance avec todos peut s'expliquer par plusieurs facteurs
 
 Ces facteurs impliqueront un trafic réseau plus important par rapport à todos:
 
-* Côté client: ce dernier quittera plus rapidement si todoListMe met du temps à s'afficher dans une situation dégradée. 
-* Côté serveur: celui-ci aura plus rapidement des problèmes pour supporter la charge en cas de forte affluence, ce qui induit une haute disponibilité accrue et donc un coût plus important.
+* **Côté client**: ce dernier quittera plus rapidement si todoListMe met du temps à s'afficher dans une situation dégradée. 
+* **Côté serveur**: celui-ci aura plus rapidement des problèmes pour supporter la charge en cas de forte affluence, ce qui induit une haute disponibilité accrue et donc un coût plus important.
 
-Ainsi, todos pourrait être améliorer sur quelques points:
+Ainsi, todos pourrait être améliorer ces quelques points:
 
-* Réduire le javascript et le CSS pour gagner des octets.
-* Essayer de réduire l'utilisation de script.
+* Réduire le javascript et le CSS pour gagner en octets.
+* Essayer de réduire l'utilisation et/ou la taille des scripts pour gagner en taille et limiter le nombre de requêtes.
