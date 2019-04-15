@@ -43,13 +43,19 @@ L’audit a été réaliser dans les conditions suivantes :
 # Conclusion
 
 A la vue des résultats, il apparait que todoListMe obtient des performances moyennes par rapport à todos. 
-En effet, si les premiers affichages de contenus sont très bons, la rapidité de l'affichage pour l'utilisateur (Speed Index) est de 3.9s; un temps assez long qui peut être augmenté dans une situation dégradée. Cela influe par conséquent sur l'interactivité de la page avec un TTI de 6,2s, quand todos affiche 0.9s.
+En effet, si les premiers affichages de contenu sont très bons, la rapidité de l'affichage pour l'utilisateur (Speed Index) est de 3.9s; un temps assez long qui peut être augmenté dans une situation dégradée. Cela influe par conséquent sur l'interactivité de la page avec un TTI de 6,2s, quand todos affiche 0.9s.
 
 La différence de performance avec todos peut s'expliquer par plusieurs facteurs:
 
-* L'utilisation d'images augmente le poids du site.
-* La présence de pubs qui augmente le nombre de requêtes.
+* L'utilisation d'images augmente le poids du site et le nombre de requêtes.
+* La présence de pubs augmente le nombre de requêtes et l'échec potentiel d'une résolution DNS ou de réponse du serveur.
 
+Ces facteurs impliqueront un trafic réseau plus important par rapport à todos:
 
+* Côté client: ce dernier quittera plus rapidement si todoListMe met du temps à s'afficher dans une situation dégradée. 
+* Côté serveur: celui-ci aura plus rapidement des problèmes pour supporter la charge en cas de forte affluence, ce qui induit une haute disponibilité accrue et donc un coût plus important.
 
-Pour les axes d'amélioration, todos: réduire le javascript et le CSS pour gagner des octets, essayer de réduire l'utilisation de script.
+Ainsi, todos pourrait être améliorer sur quelques points:
+
+* Réduire le javascript et le CSS pour gagner des octets.
+* Essayer de réduire l'utilisation de script.
