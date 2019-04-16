@@ -74,7 +74,8 @@ todoListMe:
 * link > prefetch
 * Réduire les scripts
 * Réduire les requêtes
-etc...
+* etc...
+
 Ainsi, todos pourrait être améliorer ces quelques points:
 
 * Réduire le javascript et le CSS pour gagner en octets.
