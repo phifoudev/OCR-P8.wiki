@@ -27,7 +27,15 @@ L’audit a été réaliser dans les conditions suivantes :
 
 `Time to interactive` indique le délai à partir duquel la page sera pleinement interactive.
 
-`Estimate Input Latency` correspond au temps de latence lors d’une entrée de l’utilisateur. 
+`Estimate Input Latency` correspond au temps de latence lors d’une entrée de l’utilisateur.
+
+# Graphique en cascade
+
+## todoListMe
+
+
+## Todos
+
 
 # Progression Visuelle
 
