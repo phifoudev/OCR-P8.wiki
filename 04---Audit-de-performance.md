@@ -37,9 +37,13 @@ L’audit a été réaliser dans les conditions suivantes :
 
 ![poidpartypederessource](https://user-images.githubusercontent.com/43842243/56115858-b0421580-5f64-11e9-90c5-1d7cb301a472.JPG)
 
+`bleu foncé`: todoListMe `bleu clair`: todos
+
 # Nombre de requêtes par type de ressource
 
 ![requetes](https://user-images.githubusercontent.com/43842243/56115859-b0421580-5f64-11e9-87d9-08d429e72041.JPG)
+
+`bleu foncé`: todoListMe `bleu clair`: todos
 
 # Conclusion
 
