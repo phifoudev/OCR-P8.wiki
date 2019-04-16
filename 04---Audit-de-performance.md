@@ -5,6 +5,7 @@ L’audit a été réaliser dans les conditions suivantes :
 * DevTools intégré à Google Chrome v73.0.3683.86
 * Ecran 1920*1080
 * connexion ADSL2
+* Dareboost
 
 # Performances
 
