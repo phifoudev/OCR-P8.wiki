@@ -1,11 +1,12 @@
 # Conditions de mesure
 
-L’audit a été réaliser dans les conditions suivantes :
+L’audit a été réaliser dans les conditions et avec les outils suivants :
 
-* DevTools intégré à Google Chrome v73.0.3683.86
-* Ecran 1920*1080
+* écran 1920*1080
 * connexion ADSL2
-* Dareboost
+* la fonction Audit intégrée à Google Chrome v73.0.3683.86
+* [Dareboost](https://www.dareboost.com/fr)
+* [GTmetrix](https://gtmetrix.com/)
 
 # Performances
 
@@ -32,10 +33,11 @@ L’audit a été réaliser dans les conditions suivantes :
 # Graphique en cascade
 
 ## todoListMe
-
+![todolmwf1](https://user-images.githubusercontent.com/43842243/56216197-4491a280-6061-11e9-9860-c6170626f941.JPG)
+![todolmwf2](https://user-images.githubusercontent.com/43842243/56216198-4491a280-6061-11e9-9d75-b474556e7249.JPG)
 
 ## Todos
-
+![todoswf](https://user-images.githubusercontent.com/43842243/56216199-4491a280-6061-11e9-97ea-3e04bea61abe.JPG)
 
 # Progression Visuelle
 
@@ -68,15 +70,15 @@ Ces facteurs impliqueront un trafic réseau plus important par rapport à todos:
 * **Côté client**: ce dernier quittera plus rapidement si todoListMe met du temps à s'afficher dans une situation dégradée. 
 * **Côté serveur**: celui-ci aura plus rapidement des problèmes pour supporter la charge en cas de forte affluence, ce qui induit une haute disponibilité accrue et donc un coût plus important.
 
-todoListMe:
+todoListMe pourrait être amélioré sur les points suivants:
 
-* Utiliser du CSS au lieu d'une image
+* Utiliser du CSS au lieu d'un png pour l'image de fond; la répétition alourdi la taille du site.
 * link > prefetch
 * Réduire les scripts
 * Réduire les requêtes
 * etc...
 
-Ainsi, todos pourrait être améliorer ces quelques points:
+Subsidiairement, todos pourrait être améliorer ces quelques points:
 
 * Réduire le javascript et le CSS pour gagner en octets.
 * Essayer de réduire l'utilisation et/ou la taille des scripts pour gagner en taille et limiter le nombre de requêtes.
