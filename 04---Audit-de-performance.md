@@ -68,6 +68,13 @@ Ces facteurs impliqueront un trafic réseau plus important par rapport à todos:
 * **Côté client**: ce dernier quittera plus rapidement si todoListMe met du temps à s'afficher dans une situation dégradée. 
 * **Côté serveur**: celui-ci aura plus rapidement des problèmes pour supporter la charge en cas de forte affluence, ce qui induit une haute disponibilité accrue et donc un coût plus important.
 
+todoListMe:
+
+* Utiliser du CSS au lieu d'une image
+* link > prefetch
+* Réduire les scripts
+* Réduire les requêtes
+etc...
 Ainsi, todos pourrait être améliorer ces quelques points:
 
 * Réduire le javascript et le CSS pour gagner en octets.
