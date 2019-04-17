@@ -1,4 +1,4 @@
-### [Utilisation](https://github.com/phifoudev/OCR-P8/wiki/01-Utilisation)
+### [Utilisation](https://github.com/phifoudev/OCR-P8/wiki/01 - Utilisation)
 
 * [Ajout d'une tâche](https://github.com/phifoudev/OCR-P8/wiki/01-Utilisation#ajout-dune-t%C3%A2che)
 * [Editer une tâche](https://github.com/phifoudev/OCR-P8/wiki/01-Utilisation#editer-une-t%C3%A2che)
