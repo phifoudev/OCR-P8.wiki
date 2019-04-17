@@ -5,8 +5,7 @@ L’audit a été réaliser dans les conditions et avec les outils suivants :
 * écran 1920*1080
 * connexion ADSL2
 * la fonction Audit intégrée à Google Chrome v73.0.3683.86
-* [Dareboost](https://www.dareboost.com/fr)
-* [GTmetrix](https://gtmetrix.com/)
+* Les outils de mesures en ligne [Dareboost](https://www.dareboost.com/fr) & [GTmetrix](https://gtmetrix.com/)
 
 # Performances
 
