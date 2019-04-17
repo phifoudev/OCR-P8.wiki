@@ -79,7 +79,7 @@ Ces facteurs impliqueront un trafic réseau plus important par rapport à todos:
 * Minifier les fichiers JavaScript
 * Réduire le téléchargement de ressources sur les sites tiers
 
-Subsidiairement, **todos** pourrait être améliorer ces quelques points:
+Subsidiairement, **todos** pourrait être améliorer sur ces quelques points:
 
 * Réduire le javascript et le CSS pour gagner en octets.
 * Essayer de réduire l'utilisation et/ou la taille des scripts pour gagner en taille et limiter le nombre de requêtes.
