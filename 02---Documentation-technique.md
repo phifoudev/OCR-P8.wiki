@@ -96,53 +96,55 @@ Permet de créer le modèle par défaut.
 
 `itemCounter()`: Compteur de tâches restantes.
 	
-`clearCompletedButton()`: Affiche 'Clear completed' lors du vidage de la liste.
+`clearCompletedButton()`: Affiche 'Clear completed' si les tâches complétées sont supérieur à 0.
 	
 	
 ## view.js
-Permet la manipulation du DOM et fait la liaison entre le model et le controller.
+Permet la manipulation du DOM et fait la liaison entre le model et le controller. On utilise dans les méthodes les selecteurs créer dans `helpers.js`.
 
 `_removeItem`: Supprime une tâche.
 
 `_clearCompletedButton`: Affiche ou non 'Clear completed'.
 
-`_setFilter()`:
+`_setFilter()`: Filtre les résultats suivant la page sélectionnée.
 
-`elementComplete()`:
+`elementComplete()`: Définit si une tâche est complète ou non.
 
-`_editItem()`:
+`_editItem()`: Affichage lors de l'édition d'une tâche.
 
-`_editItemDone()`
+`_editItemDone()`: Affichage lors de la fin de l'édition d'une tâche.
 
-`showEntries`
+`render()`: Permet de gérer l'affichage avec les fonctions suivantes:
 
-`removeItem`
+* `showEntries`: Affiche les tâches.
 
-`updateElementCount`
+* `removeItem`: Supprime une tâche.
 
-`clearCompletedButton`
+* `updateElementCount`: Met à jour le nombre de tâches.
 
-`contentBlockVisibility`
+* `clearCompletedButton`: Met à jour l'affichage de 'Clear completed'.
 
-`toggleAll`
+* `contentBlockVisibility`: Affiche ou non le footer.
 
-`setFilter`
+* `toggleAll`: Bascule toutes les tâches.
 
-`clearNewTodo`
+* `setFilter`: Affiche le filtre voulu.
 
-`elementComplete`
+* `clearNewTodo`: Réinitialise le champ de saisie principal.
 
-`editItem`
+* `elementComplete`: Affiche une tâche complète.
 
-`editItemDone`
+* `editItem`: Choisit une tâche en cours d'édition.
 
-`_itemId()`
+* `editItemDone`: Ferme une tâche en cours d'édition.
 
-`_bindItemEditDone()`
+`_itemId()`: Retourne l'ID d'une tâche.
 
-`_bindItemEditCancel()`
+`_bindItemEditDone()`: Gère l'arrêt d'édition d'une tâche.
 
-`bind()`
+`_bindItemEditCancel()`: Gère l'annulation d'édition d'une tâche.
+
+`bind()`: 
 
 
 
