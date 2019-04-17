@@ -100,12 +100,52 @@ Permet de créer le modèle par défaut.
 	
 	
 ## view.js
-	
-	Modifications: ES6
-	
-	Techniques:
-	
-	_removeItem(): 
+Permet la manipulation du DOM et fait la liaison entre le model et le controller.
+
+`_removeItem`: Supprime une tâche.
+
+`_clearCompletedButton`: Affiche ou non 'Clear completed'.
+
+`_setFilter()`:
+
+`elementComplete()`:
+
+`_editItem()`:
+
+`_editItemDone()`
+
+`showEntries`
+
+`removeItem`
+
+`updateElementCount`
+
+`clearCompletedButton`
+
+`contentBlockVisibility`
+
+`toggleAll`
+
+`setFilter`
+
+`clearNewTodo`
+
+`elementComplete`
+
+`editItem`
+
+`editItemDone`
+
+`_itemId()`
+
+`_bindItemEditDone()`
+
+`_bindItemEditCancel()`
+
+`bind()`
+
+
+
 
 # CSS
 ## index.css
