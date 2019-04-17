@@ -36,7 +36,7 @@ L’audit a été réaliser dans les conditions et avec les outils suivants :
 ![todolmwf2](https://user-images.githubusercontent.com/43842243/56216198-4491a280-6061-11e9-9d75-b474556e7249.JPG)
 
 ## Todos
-![todoswf](https://user-images.githubusercontent.com/43842243/56216199-4491a280-6061-11e9-97ea-3e04bea61abe.JPG)
+![todoswf](https://user-images.githubusercontent.com/43842243/56271304-7dc92180-60f8-11e9-95cd-c4efa6f9bab7.JPG)
 
 # Progression Visuelle
 
