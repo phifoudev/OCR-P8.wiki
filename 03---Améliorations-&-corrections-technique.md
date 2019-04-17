@@ -27,4 +27,4 @@ Passage du code en ES6:
 
 ## Tests Jasmine
 
-Les tests Jasmine ajoutés sont accessible dans le fichier [`ControllerSpec.js`](https://github.com/phifoudev/OCR-P8/blob/master/test/ControllerSpec.js).
+Les tests Jasmine ajoutés sont accessibles dans le fichier [`ControllerSpec.js`](https://github.com/phifoudev/OCR-P8/blob/master/test/ControllerSpec.js).
