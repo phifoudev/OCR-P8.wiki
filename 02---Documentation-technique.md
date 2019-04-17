@@ -45,17 +45,17 @@ Modifie le modèle et la vue suivant les actions réalisées par l'utilisateur a
 	
 ## helpers.js
 
-Aide pour la manipulation du DOM.
+Aide pour la manipulation du DOM. Se substitue à l'utilisation d'une librairie.
 
-`window.qs`: Récupère les éléments CSS par leurs sélecteurs. `qs` = Query Selector.
+`window.qs`: Récupère les éléments html par leurs sélecteurs CSS. `qs` = Query Selector.
 
-`window.qsa`: Récupère tout les éléments CSS par leurs sélecteurs. `qsa` = Query Selector All.
+`window.qsa`: Récupère tout les éléments html par leurs sélecteurs CSS. `qsa` = Query Selector All.
 
-`window.$on`: eventListener.
+`window.$on`: Lie un élément voulu à addEventListener.
 
-`window.$delegate`: Tout les elements ..........
+`window.$delegate`: Lie un gestionnaire d'évenement pour tout les éléments correspondant au sélecteur actuel ou futur, basé sur un élément racine.
 
-`window.$parent`: Trouver l'élément parent d'un tag.
+`window.$parent`: Trouver l'élément parent d'un élement html a partir d'un tag.
 		
 	
 ## model.js
