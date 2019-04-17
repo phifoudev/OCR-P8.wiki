@@ -62,7 +62,7 @@ En effet, si les premiers affichages de contenu sont très bons, la rapidité de
 La différence de performance avec todos peut s'expliquer par plusieurs facteurs:
 
 * L'utilisation d'images augmente le poids du site et le nombre de requêtes.
-* La présence de pubs augmente le nombre de requêtes et l'échec potentiel d'une résolution DNS ou de réponse du serveur.
+* La présence de pubs et le téléchargement de ressources augmente le nombre de requêtes et l'échec potentiel d'une résolution DNS ou de réponse du serveur.
 
 Ces facteurs impliqueront un trafic réseau plus important par rapport à todos:
 
@@ -77,7 +77,7 @@ Ces facteurs impliqueront un trafic réseau plus important par rapport à todos:
 * Optimiser les préchargements avec prefetch ou dns-prefetch de la balise `<link>`
 * Mettre en cache les ressources du site
 * Minifier les fichiers JavaScript
-* Réduire le téléchargement de ressources sur les sites tiers
+* Réduire le téléchargement de ressources sur les sites tiers ou en différer le téléchargement
 
 Subsidiairement, **todos** pourrait être améliorer sur ces quelques points:
 
