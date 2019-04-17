@@ -23,5 +23,5 @@ Passage du code en ES6:
 ## CSS
 
 ### index.css
-[#189-195](https://github.com/phifoudev/OCR-P8/blob/72dc0272aa5f5d6f4abfc1734acd40937d5c4ead/node_modules/todomvc-app-css/index.css#L189): changement pour permettre l'affichage des checkbox. Utilisation de la pseudo-classe :checkbox et changement de content: par background-image:.
+[#189-195](https://github.com/phifoudev/OCR-P8/blob/72dc0272aa5f5d6f4abfc1734acd40937d5c4ead/node_modules/todomvc-app-css/index.css#L189): changement pour permettre l'affichage des checkbox. Utilisation de la pseudo-classe `:checked` et changement de `content:` par `background-image:`.
 
