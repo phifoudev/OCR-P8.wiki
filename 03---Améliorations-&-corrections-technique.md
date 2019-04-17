@@ -25,3 +25,6 @@ Passage du code en ES6:
 ### index.css
 [#189-195](https://github.com/phifoudev/OCR-P8/blob/72dc0272aa5f5d6f4abfc1734acd40937d5c4ead/node_modules/todomvc-app-css/index.css#L189): changement pour permettre l'affichage des checkbox. Utilisation de la pseudo-classe `:checked` et changement de `content:` par `background-image:`.
 
+### Tests Jasmine
+
+Les tests Jasmine ajoutés sont accessible dans le fichier [`ControllerSpec.js`](https://github.com/phifoudev/OCR-P8/blob/master/test/ControllerSpec.js).
