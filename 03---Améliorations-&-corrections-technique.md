@@ -27,4 +27,13 @@ Passage du code en ES6:
 
 ## Tests Jasmine
 
-Les tests Jasmine ajoutés sont accessibles dans le fichier [`ControllerSpec.js`](https://github.com/phifoudev/OCR-P8/blob/master/test/ControllerSpec.js).
+Les tests Jasmine ajoutés sont accessibles dans le fichier [`ControllerSpec.js`](https://github.com/phifoudev/OCR-P8/blob/master/test/ControllerSpec.js) aux lignes suivantes: 
+* [#61](https://github.com/phifoudev/OCR-P8/blob/6b1da8d2dcbaba639e00d42b256d716caa80e457/test/ControllerSpec.js#L61)
+* [#91](https://github.com/phifoudev/OCR-P8/blob/6b1da8d2dcbaba639e00d42b256d716caa80e457/test/ControllerSpec.js#L91)
+* [#103](https://github.com/phifoudev/OCR-P8/blob/6b1da8d2dcbaba639e00d42b256d716caa80e45/test/ControllerSpec.js#L103)
+* [#158](https://github.com/phifoudev/OCR-P8/blob/6b1da8d2dcbaba639e00d42b256d716caa80e45/test/ControllerSpec.js#L158)
+* [#169](https://github.com/phifoudev/OCR-P8/blob/6b1da8d2dcbaba639e00d42b256d716caa80e45/test/ControllerSpec.js#L169)
+* [#182](https://github.com/phifoudev/OCR-P8/blob/6b1da8d2dcbaba639e00d42b256d716caa80e45/test/ControllerSpec.js#L182)
+* [#195](https://github.com/phifoudev/OCR-P8/blob/6b1da8d2dcbaba639e00d42b256d716caa80e45/test/ControllerSpec.js#L195)
+* [#210](https://github.com/phifoudev/OCR-P8/blob/6b1da8d2dcbaba639e00d42b256d716caa80e45/test/ControllerSpec.js#L210)
+* [#257](https://github.com/phifoudev/OCR-P8/blob/6b1da8d2dcbaba639e00d42b256d716caa80e45/test/ControllerSpec.js#L257)
