@@ -10,6 +10,20 @@ L'application est basée sur le modèle Model View Controller.
 Permet d'instancier l'application avec la classe `Todo`. 
 On y instancie dans les arguments de son constructeur les classes nécessaires à son fonctionnement.
 
+## helpers.js
+
+Aide pour la manipulation du DOM. Se substitue à l'utilisation d'une librairie.
+
+`window.qs`: Récupère les éléments html par leurs sélecteurs CSS. `qs` = Query Selector.
+
+`window.qsa`: Récupère tout les éléments html par leurs sélecteurs CSS. `qsa` = Query Selector All.
+
+`window.$on`: Lie un élément voulu à addEventListener.
+
+`window.$delegate`: Lie un gestionnaire d'évenement pour tout les éléments correspondant au sélecteur actuel ou futur, basé sur un élément racine.
+
+`window.$parent`: Trouver l'élément parent d'un élement html a partir d'un tag.
+
 ## controller.js
 
 Modifie le modèle et la vue suivant les actions réalisées par l'utilisateur avec la classe `Controller`.
@@ -43,22 +57,7 @@ Modifie le modèle et la vue suivant les actions réalisées par l'utilisateur a
 `_filter()`: Refiltre la liste des tâches.
 
 `_updateFilterState()`: Met à jour l'état du filtre sélectionné.
-	
-## helpers.js
 
-Aide pour la manipulation du DOM. Se substitue à l'utilisation d'une librairie.
-
-`window.qs`: Récupère les éléments html par leurs sélecteurs CSS. `qs` = Query Selector.
-
-`window.qsa`: Récupère tout les éléments html par leurs sélecteurs CSS. `qsa` = Query Selector All.
-
-`window.$on`: Lie un élément voulu à addEventListener.
-
-`window.$delegate`: Lie un gestionnaire d'évenement pour tout les éléments correspondant au sélecteur actuel ou futur, basé sur un élément racine.
-
-`window.$parent`: Trouver l'élément parent d'un élement html a partir d'un tag.
-		
-	
 ## model.js
 Permet de créer un nouvel objet `Model` et permettre le stockage des informations dans `LocalStorage`.
 
