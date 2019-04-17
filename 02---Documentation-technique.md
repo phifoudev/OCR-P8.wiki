@@ -144,10 +144,7 @@ Permet la manipulation du DOM et fait la liaison entre le model et le controller
 
 `_bindItemEditCancel()`: Gère l'annulation d'édition d'une tâche.
 
-`bind()`: 
-
-
-
+`bind()`: Gère le JavaScript suivant l'événement retourné.
 
 # CSS
 ## index.css
