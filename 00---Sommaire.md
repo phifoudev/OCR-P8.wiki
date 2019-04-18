@@ -13,6 +13,7 @@
 * [Global](https://github.com/phifoudev/OCR-P8/wiki/03---Am%C3%A9liorations-&-corrections-technique#global)
 * [Javascript](https://github.com/phifoudev/OCR-P8/wiki/03---Am%C3%A9liorations-&-corrections-technique#javascript)
 * [CSS](https://github.com/phifoudev/OCR-P8/wiki/03---Am%C3%A9liorations-&-corrections-technique#css)
+*[Tests Jasmine](https://github.com/phifoudev/OCR-P8/wiki/03---Am%C3%A9liorations-&-corrections-technique#tests-jasmine)
 
 
 ### [Audit de performance](https://github.com/phifoudev/OCR-P8/wiki/04---Audit-de-performance)
