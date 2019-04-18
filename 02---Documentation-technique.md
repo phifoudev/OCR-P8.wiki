@@ -75,7 +75,7 @@ Permet de créer un nouvel objet `Model` et permettre le stockage des informatio
 
 
 ## store.js
-Permet de créer une BDD temporaire dans `LocalStorage`.
+Permet de créer une BDD temporaire avec la classe `Store` dans `LocalStorage`.
 
 `find()`: Trouve les tâches a partir d'une requête.
 
@@ -90,7 +90,7 @@ Permet de créer une BDD temporaire dans `LocalStorage`.
 	
 	
 ## template.js
-Permet de créer le modèle par défaut.
+Permet de créer le modèle par défaut avec la classe `Template`.
 
 `show()`: Crée les balises `<li>` de chaque tâches.
 
