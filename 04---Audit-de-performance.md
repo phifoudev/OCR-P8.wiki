@@ -72,7 +72,7 @@ Ces facteurs impliqueront un trafic réseau plus important par rapport à todos:
 **todoListMe** pourrait être amélioré sur les points suivants:
 
 **Techniques:**
-* Mettre en place un certificat SSL.
+* Mettre en place un certificat TLS.
 * Utiliser du CSS au lieu d'une image pour l'image de fond; la répétition alourdi le site.
 * Combiner les petites images dans une sprite CSS pour réduire le nombre de fichiers à télécharger et afin d'accélèrer le chargement.
 * Optimiser le CSS.
