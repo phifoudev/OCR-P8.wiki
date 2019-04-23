@@ -27,7 +27,7 @@ Passage du code en ES6:
 
 ## Tests Jasmine
 
-Les tests Jasmine ajoutés sont accessibles dans le fichier [`ControllerSpec.js`](https://github.com/phifoudev/OCR-P8/blob/master/test/ControllerSpec.js) aux lignes suivantes: 
+Les tests unitaires ajoutés sont accessibles dans le fichier [`ControllerSpec.js`](https://github.com/phifoudev/OCR-P8/blob/master/test/ControllerSpec.js) aux lignes suivantes: 
 * [#61](https://github.com/phifoudev/OCR-P8/blob/6b1da8d2dcbaba639e00d42b256d716caa80e457/test/ControllerSpec.js#L61): Afficher les entrées au démarrage.
 * [#91](https://github.com/phifoudev/OCR-P8/blob/6b1da8d2dcbaba639e00d42b256d716caa80e457/test/ControllerSpec.js#L91): Voir les entrées actives.
 * [#103](https://github.com/phifoudev/OCR-P8/blob/6b1da8d2dcbaba639e00d42b256d716caa80e45/test/ControllerSpec.js#L103): Voir les entrées complétées.
