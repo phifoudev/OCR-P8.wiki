@@ -37,5 +37,5 @@ Les tests unitaires ajoutés sont accessibles dans le fichier [`ControllerSpec.j
 * [#194](https://github.com/phifoudev/OCR-P8/blob/dfec6e5e33967b671f7e0efbdbb71998a96bf2d2/test/ControllerSpec.js#L194): Mettre en surbrillance le filtre "Active" au basculement sur la vue active.
 * [#206](https://github.com/phifoudev/OCR-P8/blob/dfec6e5e33967b671f7e0efbdbb71998a96bf2d2/test/ControllerSpec.js#L206): Basculer toutes les tâches en 'terminées'.
 * [#222](https://github.com/phifoudev/OCR-P8/blob/dfec6e5e33967b671f7e0efbdbb71998a96bf2d2/test/ControllerSpec.js#L222): Mettre à jour la vue.
-* [#238](https://github.com/phifoudev/OCR-P8/blob/dfec6e5e33967b671f7e0efbdbb71998a96bf2d2/test/ControllerSpec.js#L238): Ajouter une nouvelle tâche au modèle.
-* [#285](https://github.com/phifoudev/OCR-P8/blob/dfec6e5e33967b671f7e0efbdbb71998a96bf2d2/test/ControllerSpec.js#L285): Supprimer une entrée du modèle.
+* [#239](https://github.com/phifoudev/OCR-P8/blob/dfec6e5e33967b671f7e0efbdbb71998a96bf2d2/test/ControllerSpec.js#L239): Ajouter une nouvelle tâche au modèle.
+* [#286](https://github.com/phifoudev/OCR-P8/blob/dfec6e5e33967b671f7e0efbdbb71998a96bf2d2/test/ControllerSpec.js#L286): Supprimer une entrée du modèle.
