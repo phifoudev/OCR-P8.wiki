@@ -10,6 +10,8 @@ L'application est basée sur le modèle Model View Controller (MVC).
 Permet d'instancier l'application avec la classe `Todo`. 
 On y instancie dans les arguments de son constructeur les classes nécessaires à son fonctionnement.
 
+`setView()`: Permet de changer la vue en fonction de l'adresse actuelle.
+
 ## helpers.js
 
 Aide pour la manipulation du DOM. Se substitue à l'utilisation d'une librairie.
