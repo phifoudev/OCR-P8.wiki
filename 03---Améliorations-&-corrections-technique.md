@@ -32,6 +32,7 @@ Les tests unitaires ajoutés sont accessibles dans le fichier [`ControllerSpec.j
 * [#91](https://github.com/phifoudev/OCR-P8/blob/dfec6e5e33967b671f7e0efbdbb71998a96bf2d2/test/ControllerSpec.js#L91): Voir les entrées actives.
 * [#103](https://github.com/phifoudev/OCR-P8/blob/dfec6e5e33967b671f7e0efbdbb71998a96bf2d2/test/ControllerSpec.js#L103): Lire les entrées actives.
 * [#115](https://github.com/phifoudev/OCR-P8/blob/dfec6e5e33967b671f7e0efbdbb71998a96bf2d2/test/ControllerSpec.js#L115): Voir les entrées complétées.
+* [#127](https://github.com/phifoudev/OCR-P8/blob/dfec6e5e33967b671f7e0efbdbb71998a96bf2d2/test/ControllerSpec.js#L127): Lire les entrées complétées.
 * [#158](https://github.com/phifoudev/OCR-P8/blob/dfec6e5e33967b671f7e0efbdbb71998a96bf2d2/test/ControllerSpec.js#L158): Mettre en surbrillance le filtre "All" par défaut.
 * [#169](https://github.com/phifoudev/OCR-P8/blob/dfec6e5e33967b671f7e0efbdbb71998a96bf2d2/test/ControllerSpec.js#L169): Mettre en surbrillance le filtre "Active" au basculement sur la vue active.
 * [#182](https://github.com/phifoudev/OCR-P8/blob/dfec6e5e33967b671f7e0efbdbb71998a96bf2d2/test/ControllerSpec.js#L182): Basculer toutes les tâches en 'terminées'.
