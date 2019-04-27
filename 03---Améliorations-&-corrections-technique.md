@@ -28,13 +28,13 @@ Passage du code en ES6:
 ## Tests Jasmine
 
 Les tests unitaires ajoutés sont accessibles dans le fichier [`ControllerSpec.js`](https://github.com/phifoudev/OCR-P8/blob/master/test/ControllerSpec.js) aux lignes suivantes: 
-* [#61](https://github.com/phifoudev/OCR-P8/blob/6b1da8d2dcbaba639e00d42b256d716caa80e457/test/ControllerSpec.js#L61): Afficher les entrées au démarrage.
-* [#91](https://github.com/phifoudev/OCR-P8/blob/6b1da8d2dcbaba639e00d42b256d716caa80e457/test/ControllerSpec.js#L91): Voir les entrées actives.
+* [#61](https://github.com/phifoudev/OCR-P8/blob/dfec6e5e33967b671f7e0efbdbb71998a96bf2d2/test/ControllerSpec.js#L61): Afficher les entrées au démarrage.
+* [#91](https://github.com/phifoudev/OCR-P8/blob/dfec6e5e33967b671f7e0efbdbb71998a96bf2d2/test/ControllerSpec.js#L91): Voir les entrées actives.
 * [#103](https://github.com/phifoudev/OCR-P8/blob/dfec6e5e33967b671f7e0efbdbb71998a96bf2d2/test/ControllerSpec.js#L103): Lire les entrées actives.
-* [#115](https://github.com/phifoudev/OCR-P8/blob/6b1da8d2dcbaba639e00d42b256d716caa80e45/test/ControllerSpec.js#L115): Voir les entrées complétées.
-* [#158](https://github.com/phifoudev/OCR-P8/blob/6b1da8d2dcbaba639e00d42b256d716caa80e45/test/ControllerSpec.js#L158): Mettre en surbrillance le filtre "All" par défaut.
-* [#169](https://github.com/phifoudev/OCR-P8/blob/6b1da8d2dcbaba639e00d42b256d716caa80e45/test/ControllerSpec.js#L169): Mettre en surbrillance le filtre "Active" au basculement sur la vue active.
-* [#182](https://github.com/phifoudev/OCR-P8/blob/6b1da8d2dcbaba639e00d42b256d716caa80e45/test/ControllerSpec.js#L182): Basculer toutes les tâches en 'terminées'.
-* [#195](https://github.com/phifoudev/OCR-P8/blob/6b1da8d2dcbaba639e00d42b256d716caa80e45/test/ControllerSpec.js#L195): Mettre à jour la vue.
-* [#210](https://github.com/phifoudev/OCR-P8/blob/6b1da8d2dcbaba639e00d42b256d716caa80e45/test/ControllerSpec.js#L210): Ajouter une nouvelle tâche au modèle.
-* [#257](https://github.com/phifoudev/OCR-P8/blob/6b1da8d2dcbaba639e00d42b256d716caa80e45/test/ControllerSpec.js#L257): Supprimer une entrée du modèle.
+* [#115](https://github.com/phifoudev/OCR-P8/blob/dfec6e5e33967b671f7e0efbdbb71998a96bf2d2/test/ControllerSpec.js#L115): Voir les entrées complétées.
+* [#158](https://github.com/phifoudev/OCR-P8/blob/dfec6e5e33967b671f7e0efbdbb71998a96bf2d2/test/ControllerSpec.js#L158): Mettre en surbrillance le filtre "All" par défaut.
+* [#169](https://github.com/phifoudev/OCR-P8/blob/dfec6e5e33967b671f7e0efbdbb71998a96bf2d2/test/ControllerSpec.js#L169): Mettre en surbrillance le filtre "Active" au basculement sur la vue active.
+* [#182](https://github.com/phifoudev/OCR-P8/blob/dfec6e5e33967b671f7e0efbdbb71998a96bf2d2/test/ControllerSpec.js#L182): Basculer toutes les tâches en 'terminées'.
+* [#195](https://github.com/phifoudev/OCR-P8/blob/dfec6e5e33967b671f7e0efbdbb71998a96bf2d2/test/ControllerSpec.js#L195): Mettre à jour la vue.
+* [#210](https://github.com/phifoudev/OCR-P8/blob/dfec6e5e33967b671f7e0efbdbb71998a96bf2d2/test/ControllerSpec.js#L210): Ajouter une nouvelle tâche au modèle.
+* [#257](https://github.com/phifoudev/OCR-P8/blob/dfec6e5e33967b671f7e0efbdbb71998a96bf2d2/test/ControllerSpec.js#L257): Supprimer une entrée du modèle.
