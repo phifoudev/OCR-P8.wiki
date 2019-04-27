@@ -1,4 +1,4 @@
-L'application est basée sur le modèle Model View Controller.
+L'application est basée sur le modèle Model View Controller (MVC).
 
 * Le modèle (Model) contient les données à afficher. ex: SQL
 * La vue (View) contient la présentation de l'interface graphique. ex: HTML & CSS
