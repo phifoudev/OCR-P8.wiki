@@ -15,7 +15,7 @@ Passage du code en ES6:
 
 [#84](https://github.com/phifoudev/OCR-P8/blob/72dc0272aa5f5d6f4abfc1734acd40937d5c4ead/js/store.js#L84): Changement de la génération d'un ID unique avec la méthode `Date.now()`.
 
-[#117](https://github.com/phifoudev/OCR-P8/blob/72dc0272aa5f5d6f4abfc1734acd40937d5c4ead/js/store.js#L117): Suppression d'une boucle inutile dans la méthode `remove()`.
+[#117](https://github.com/phifoudev/OCR-P8/blob/72dc0272aa5f5d6f4abfc1734acd40937d5c4ead/js/store.js#L117): Suppression d'une boucle inutile dans la méthode `remove()` qui vérifiait si un ID était égale à un ID.
 
 ### template.js
 [#61](https://github.com/phifoudev/OCR-P8/blob/24b256d7c405a608f580f000aeaf183eae9017da/js/template.js#L61): Méthode show(). Suppression des variables i et l et ajout de let dans la boucle. Remplacement de `view = view + template` par `view += template`.
