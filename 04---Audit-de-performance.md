@@ -74,7 +74,7 @@ Ces facteurs impliqueront un trafic réseau plus important par rapport à todos:
 **Techniques:**
 * Mettre en place un certificat SSL/TLS.
 * Utiliser du CSS au lieu d'une image pour l'image de fond; la répétition alourdi le site.
-* Combiner les petites images dans une sprite CSS pour réduire le nombre de fichiers à télécharger et afin d'accélèrer le chargement.
+* Combiner les petites images dans une sprite CSS pour réduire le nombre de fichiers à télécharger afin d'accélèrer le chargement.
 * Optimiser le CSS.
 * Optimiser les préchargements avec prefetch ou dns-prefetch de la balise `<link>`.
 * Mettre en cache les ressources du site.
@@ -91,5 +91,5 @@ Subsidiairement, **todos** pourrait être améliorer sur ces quelques points:
 * Essayer de réduire l'utilisation et/ou la taille des scripts pour gagner en taille et limiter le nombre de requêtes.
 
 **Fonctionnels:**
-* Etre responsive
+* Etre responsive.
 * Augmenter le nombre de fonctionnalités dont dispose todoListMe: créer des listes de tâches, définir des dates, synchroniser les données, etc...
