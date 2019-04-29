@@ -61,7 +61,7 @@ Modifie le modèle et la vue suivant les actions réalisées par l'utilisateur a
 `_updateFilterState()`: Met à jour l'état du filtre sélectionné.
 
 ## model.js
-Permet de créer un nouvel objet `Model` et permettre le stockage des informations dans `LocalStorage`.
+Permet de créer un nouvel objet `Model` et permettre la manipulation des informations dans `LocalStorage`.
 
 `create()`: Crée un nouvel modèle.
 
